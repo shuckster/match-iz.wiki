@@ -8,6 +8,8 @@
 ### Default behaviour
 
 ```js
+import { match, when } from 'match-iz'
+
 match('hello, world!')(
   when(/world/, fullRegExpMatchArray => {
     return fullRegExpMatchArray
@@ -32,6 +34,8 @@ match({ text: 'hello, world!' })(
 If specified, capture groups are extracted automatically from regular-expressions (with the second argument of the `when`-handler being the full-match if you need it):
 
 ```js
+import { match, when, otherwise } from 'match-iz'
+
 match('1 + 2')(
   when(
     /(?<left>\d+) \+ (?<right>\d+)/,
