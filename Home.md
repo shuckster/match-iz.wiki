@@ -24,7 +24,7 @@ Check the sidebar for everything else.
 
 ### Date Pattern-helpers
 
-| Time                       | Days of the week    | Weeks of the month | Months           | Years                 |
+| [Time](https://github.com/shuckster/match-iz/wiki/Date-Pattern-helpers#time)                       | [Days of the week](https://github.com/shuckster/match-iz/wiki/Date-Pattern-helpers#days-of-the-week)    | [Weeks of the month](https://github.com/shuckster/match-iz/wiki/Date-Pattern-helpers#weeks-of-the-month) | [Months](https://github.com/shuckster/match-iz/wiki/Date-Pattern-helpers#months)           | [Years](https://github.com/shuckster/match-iz/wiki/Date-Pattern-helpers#years)                 |
 | -------------------------- | ------------------- | ------------------ | ---------------- | --------------------- |
 | `isHour(0..23)`            | `isDay(-31..31)`    | `nthSun(-5..5)`    | `isMonth(1..12)` | `isYear(n)`           |
 | `isMinute(0..59)`          | `isDayOfWeek(0..6)` | `nthMon(-5..5)`    | -                | `isWeekNumber(1..52)` |
