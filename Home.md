@@ -11,7 +11,7 @@ Check the sidebar for everything else.
 
 ### Core Pattern-helpers
 
-| Numbers        | Strings           | Strings/Arrays | Arrays       | Truthiness | Primitives                                              | Negate     | Combinators       |
+| [Numbers](https://github.com/shuckster/match-iz/wiki/Core-Pattern-helpers#numbers)        | [Strings](https://github.com/shuckster/match-iz/wiki/Core-Pattern-helpers#strings)           | [Strings/Arrays](https://github.com/shuckster/match-iz/wiki/Core-Pattern-helpers#strings--arrays) | [Arrays](https://github.com/shuckster/match-iz/wiki/Core-Pattern-helpers#arrays)       | [Truthiness](https://github.com/shuckster/match-iz/wiki/Core-Pattern-helpers#truthiness) | [Primitives](https://github.com/shuckster/match-iz/wiki/Core-Pattern-helpers#primitives)                                              | [Negation](https://github.com/shuckster/match-iz/wiki/Core-Pattern-helpers#negation)     | [Combinators](https://github.com/shuckster/match-iz/wiki/Core-Pattern-helpers#combinators)       |
 | -------------- | ----------------- | -------------- | ------------ | ---------- | ------------------------------------------------------- | ---------- | ----------------- |
 | `gt(n)`        | `startsWith('s')` | `includes(o)`  | `some(...)`  | `empty`    | `isArray`                                               | `not(...)` | `allOf(...)`      |
 | `lt(n)`        | `endsWith('s')`   | -              | `every(...)` | `falsy`    | `isDate`                                                | -          | `anyOf(...)`      |
