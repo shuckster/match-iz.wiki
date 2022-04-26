@@ -2,11 +2,11 @@
 
 ## Date Pattern-helpers
 
-- Time
-- Days of the week
-- Weeks of the month
-- Months
-- Years
+- [Time](#time)
+- [Days of the week](#days-of-the-week)
+- [Weeks of the month](#weeks-of-the-month)
+- [Months](#months)
+- [Years](#years)
 
 The following date matchers are available from `match-iz/dates` (or directly from the `matchiz` global variable if you're using the browser-build.)
 
