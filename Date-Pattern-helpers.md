@@ -29,7 +29,7 @@ The following date matchers are available from `match-iz/dates` (or directly fro
 | `inTheNext(n,timeFrame)`   | -                                     | -                                         | -                 | -                     |
 | `inTheFuture(n,timeFrame)` | -                                     | -                                         | -                 | -                     |
 | -                          | -                                     | -                                         | -                 | -                     |
-| `isTime(n)`                | -                                     | -                                         | -                 | -                     |
+| `isTime(ms)`               | -                                     | -                                         | -                 | -                     |
 
 ```js
 import { isSun, ...etc } from 'match-iz/dates'
