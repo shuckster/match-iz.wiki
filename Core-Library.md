@@ -196,6 +196,20 @@ when({ error })(<Error {...props} />)
 
 `spread()` just makes it easy to do this with more than one prop:
 
+```js
+const { loading, error, data } = spread(defined)
+
+loading === defined // true
+error === defined // true
+data === defined // true
+
+when({ loading })(<Loading />)
+when({ error })(<Error {...props} />)
+when({ data })(<Page {...props} />)
+```
+
+It uses [Proxy](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Proxy) to achieve this.
+
 ### `cata()`
 
 Use `cata()` to integrate `match-iz` with your ADTs/monads:
