@@ -9,6 +9,8 @@ Check the sidebar for everything else.
 
 ## Pattern-helper Cheatsheets
 
+Follow the links in the headers for example usage.
+
 ### Core Pattern-helpers
 
 | [Numbers](https://github.com/shuckster/match-iz/wiki/Core-Pattern-helpers#numbers)        | [Strings](https://github.com/shuckster/match-iz/wiki/Core-Pattern-helpers#strings)           | [Strings/Arrays](https://github.com/shuckster/match-iz/wiki/Core-Pattern-helpers#strings--arrays) | [Arrays](https://github.com/shuckster/match-iz/wiki/Core-Pattern-helpers#arrays)       | [Truthiness](https://github.com/shuckster/match-iz/wiki/Core-Pattern-helpers#truthiness) | [Primitives](https://github.com/shuckster/match-iz/wiki/Core-Pattern-helpers#primitives)                                              | [Negation](https://github.com/shuckster/match-iz/wiki/Core-Pattern-helpers#negation)     | [Combinators](https://github.com/shuckster/match-iz/wiki/Core-Pattern-helpers#combinators)       |
