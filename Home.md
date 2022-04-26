@@ -11,6 +11,7 @@ Pages in this documentation:
 - [Core Pattern-helpers](https://github.com/shuckster/match-iz/wiki/Core-Pattern-helpers)
 - [Date Pattern-helpers](https://github.com/shuckster/match-iz/wiki/Date-Pattern-helpers)
 - [Regular Expression Matching](https://github.com/shuckster/match-iz/wiki/Regular-Expression-Matching)
+- [Some Examples](https://github.com/shuckster/match-iz/wiki/Some-Examples)
 
 ## Pattern-helper Cheatsheets
 
