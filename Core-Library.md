@@ -1,5 +1,9 @@
 # `match-iz` 🔥 docs
 
+```js
+import { match, against, when, otherwise, pluck, spread, cata } from 'match-iz'
+```
+
 ## Core Library
 
 - [match, against, when, otherwise](#match--against--when--otherwise)
