@@ -9,6 +9,8 @@
 
 ### match / against / when / otherwise
 
+---
+
 #### `match()` / `against()`
 
 ```js
@@ -33,6 +35,8 @@ match(haystack)(
 ```
 
 However, using `when` makes `match` more powerful:
+
+---
 
 #### `when()`
 
@@ -95,6 +99,8 @@ match(haystack)(
 )
 ```
 
+---
+
 #### `otherwise()`
 
 ```js
@@ -143,6 +149,8 @@ match({ message: 'hello wrrld!', number: 42 })(
 
 This behaviour was deprecated in version 2.3.0 and removed in version 3.0.0 to prevent unusual behaviour when working with haystacks that may or may not be an array.
 
+---
+
 ### `pluck()`
 
 Use `pluck` to extract values of interest when matching against array/object haystacks:
@@ -168,6 +176,8 @@ match([1, 2, 3])(
   })
 )
 ```
+
+---
 
 ### `spread()`
 
@@ -212,6 +222,8 @@ when({ data }, <Page {...props} />)
 ```
 
 It uses [Proxy](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Proxy) to achieve this.
+
+---
 
 ### `cata()`
 
