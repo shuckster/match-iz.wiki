@@ -23,6 +23,10 @@ Follow the links in the headers for example usage.
 
 ### Core Pattern-helpers
 
+```js
+import { gt, lt, startsWith, ...etc } from 'match-iz'
+```
+
 | [Numbers](https://github.com/shuckster/match-iz/wiki/Core-Pattern-helpers#numbers) | [Strings](https://github.com/shuckster/match-iz/wiki/Core-Pattern-helpers#strings) | [Strings/Arrays](https://github.com/shuckster/match-iz/wiki/Core-Pattern-helpers#strings--arrays) | [Arrays](https://github.com/shuckster/match-iz/wiki/Core-Pattern-helpers#arrays) | [Truthiness](https://github.com/shuckster/match-iz/wiki/Core-Pattern-helpers#truthiness) | [Primitives](https://github.com/shuckster/match-iz/wiki/Core-Pattern-helpers#primitives) | [Negation](https://github.com/shuckster/match-iz/wiki/Core-Pattern-helpers#negation) | [Combinators](https://github.com/shuckster/match-iz/wiki/Core-Pattern-helpers#combinators) |
 | ---------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------ |
 | `gt(n)`                                                                            | `startsWith('s')`                                                                  | `includes(o)`                                                                                     | `some(...)`                                                                      | `empty`                                                                                  | `isArray`                                                                                | `not(...)`                                                                           | `allOf(...)`                                                                               |
@@ -34,11 +38,12 @@ Follow the links in the headers for example usage.
 | -                                                                                  | -                                                                                  | -                                                                                                 | -                                                                                | -                                                                                        | `isString`                                                                               | -                                                                                    | -                                                                                          |
 | -                                                                                  | -                                                                                  | -                                                                                                 | -                                                                                | -                                                                                        | `instanceOf`                                                                             | -                                                                                    | -                                                                                          |
 
-```js
-import { gt, lt, startsWith, ...etc } from 'match-iz'
-```
-
 ### Date Pattern-helpers
+
+```js
+import { isHour, isDay, isTime, ...etc } from 'match-iz/dates'
+import { isHour, isDay, isTime, ...etc } from 'match-iz/dates/utc'
+```
 
 | [Time](https://github.com/shuckster/match-iz/wiki/Date-Pattern-helpers#time) | [Days of the week](https://github.com/shuckster/match-iz/wiki/Date-Pattern-helpers#days-of-the-week) | [Weeks of the month](https://github.com/shuckster/match-iz/wiki/Date-Pattern-helpers#weeks-of-the-month) | [Months](https://github.com/shuckster/match-iz/wiki/Date-Pattern-helpers#months) | [Years](https://github.com/shuckster/match-iz/wiki/Date-Pattern-helpers#years) |
 | ---------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------- | ------------------------------------------------------------------------------ |
@@ -60,11 +65,6 @@ import { gt, lt, startsWith, ...etc } from 'match-iz'
 | `inTheFuture(n,timeFrame)`                                                   | -                                                                                                    | -                                                                                                        | -                                                                                | -                                                                              |
 | -                                                                            | -                                                                                                    | -                                                                                                        | -                                                                                | -                                                                              |
 | `isTime(ms)`                                                                 | -                                                                                                    | -                                                                                                        | -                                                                                | -                                                                              |
-
-```js
-import { isHour, isDay, isTime, ...etc } from 'match-iz/dates'
-import { isHour, isDay, isTime, ...etc } from 'match-iz/dates/utc'
-```
 
 ## Installation / Imports
 
