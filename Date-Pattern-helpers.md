@@ -33,8 +33,6 @@ The following date matchers are available from `match-iz/dates` (or directly fro
 
 ```js
 import { isSun, ...etc } from 'match-iz/dates'
-
-// UTC versions:
 import { isSun, ...etc } from 'match-iz/dates/utc'
 ```
 
