@@ -152,9 +152,9 @@ match(new Date())(
 
 ```js
 match(new Date())(
-  when(isJan)("It's January"),
-  when(anyOf(isFeb, isMar))('Is it February or March?'),
-  when(allOf(isDec, isDay(24)))('Christmas already?'),
+  when(isJan, "It's January"),
+  when(anyOf(isFeb, isMar), 'Is it February or March?'),
+  when(allOf(isDec, isDay(24)), 'Christmas already?'),
   when(isMonth(1), "It's January, of course"),
   when(
     isMonth(x => [4, 5].includes(x)),
