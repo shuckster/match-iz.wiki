@@ -13,7 +13,7 @@
 
 `match-iz` provides a number of composable matchers you can use to build patterns:
 
-| Numbers        | Strings           | Strings/Arrays | Arrays       | Truthiness | Primitives                                              | Negate     | Combinators       |
+| [Numbers](#numbers)        | [Strings](#strings)           | [Strings/Arrays](#strings--arrays) | [Arrays](#arrays)       | [Truthiness](#truthiness) | [Primitives](#primitives)                                              | [Negation](#negation)     | [Combinators](#combinators)       |
 | -------------- | ----------------- | -------------- | ------------ | ---------- | ------------------------------------------------------- | ---------- | ----------------- |
 | `gt(n)`        | `startsWith('s')` | `includes(o)`  | `some(...)`  | `empty`    | `isArray`                                               | `not(...)` | `allOf(...)`      |
 | `lt(n)`        | `endsWith('s')`   | -              | `every(...)` | `falsy`    | `isDate`                                                | -          | `anyOf(...)`      |
