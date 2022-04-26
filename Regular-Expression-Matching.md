@@ -2,8 +2,8 @@
 
 ## Regular Expression Matching
 
-- Default behaviour
-- Named capture-groups
+- [Default behaviour](#default-behaviour)
+- [Named capture-groups](#named-capture-groups)
 
 
 ### Default behaviour
