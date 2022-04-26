@@ -90,8 +90,8 @@ match(haystack)(
 
 // The `when` equivalent of the above:
 match(haystack)(
-  when(hs => hs.length > 0)(hs => 'haystack has length'),
-  when(hs => !hs)(hs => 'haystack is falsy')
+  when(haystack => haystack.length > 0, 'haystack has length'),
+  when(haystack => !haystack, 'haystack is falsy')
 )
 ```
 
@@ -112,13 +112,13 @@ You can use `allOf` (AND) `anyOf` (OR) and `not` (NOT) to build more complex con
 
 ```js
 match(haystack)(
-  when(allOf({ msg: endsWith('world!') }, { num: not(42) }))(() => {
+  when(allOf({ msg: endsWith('world!') }, { num: not(42) }), () => {
     return 'A'
   }),
-  when(anyOf({ msg: not(startsWith('hello')) }, { num: 42 }))(() => {
+  when(anyOf({ msg: not(startsWith('hello')) }, { num: 42 }), () => {
     return 'B'
   }),
-  when(anyOf(1, 2, not('chili dogs')))(() => {
+  when(anyOf(1, 2, not('chili dogs')), () => {
     return 'C'
   })
 )
@@ -129,11 +129,14 @@ match(haystack)(
 ```js
 // OR example:
 match({ message: 'hello wrrld!', number: 42 })(
-  when([
-    // if message ends with "world!" OR number === 42
-    { message: endsWith('world!') },
-    { number: 42 }
-  ])('ok!')
+  when(
+    [
+      // if message ends with "world!" OR number === 42
+      { message: endsWith('world!') },
+      { number: 42 }
+    ],
+    'ok!'
+  )
 )
 // "ok!"
 ```
@@ -148,7 +151,7 @@ Use `pluck` to extract values of interest when matching against array/object hay
 import { pluck } from 'match-iz'
 
 match(action)(
-  when({ type: 'add-todo', payload: pluck() })(payload => {
+  when({ type: 'add-todo', payload: pluck() }, payload => {
     return `Adding todo: ${payload}`
   })
 )
@@ -156,11 +159,11 @@ match(action)(
 // `pluck` accepts patterns, so you
 // can guard before extracting values:
 match([1, 2, 3])(
-  when([1, 2, pluck(3)])(three => {
+  when([1, 2, pluck(3)], three => {
     return '[2] is the number 3!'
   }),
 
-  when([1, 2, pluck(isNumber)])(num => {
+  when([1, 2, pluck(isNumber)], num => {
     return `[2] is a number: ${num}`
   })
 )
@@ -184,14 +187,14 @@ But we can lean on [Object initializer notation](https://developer.mozilla.org/e
 import { defined } from 'match-iz'
 
 // without:
-when({ error: defined })(<Error {...props} />)
+when({ error: defined }, <Error {...props} />)
 ```
 
 ```js
 const error = defined
 
 // with:
-when({ error })(<Error {...props} />)
+when({ error }, <Error {...props} />)
 ```
 
 `spread()` just makes it easy to do this with more than one prop:
@@ -203,9 +206,9 @@ loading === defined // true
 error === defined // true
 data === defined // true
 
-when({ loading })(<Loading />)
-when({ error })(<Error {...props} />)
-when({ data })(<Page {...props} />)
+when({ loading }, <Loading />)
+when({ error }, <Error {...props} />)
+when({ data }, <Page {...props} />)
 ```
 
 It uses [Proxy](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Proxy) to achieve this.
