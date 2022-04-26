@@ -90,7 +90,7 @@ Browser/UMD:
 <script src="https://unpkg.com/match-iz/dist/match-iz.browser.js"></script>
 <script>
   const { match, when, otherwise, ...core lib } = matchiz
-  const { isAM, isSat, ...date pattern-helpers } = matchiz
-  const { isAM, isSat, ...UTC date pattern-helpers } = matchiz.utc
+  const { isAM, isPM, ...date pattern-helpers } = matchiz
+  const { isTime, ...UTC date pattern-helpers } = matchiz.utc
 </script>
 ```
