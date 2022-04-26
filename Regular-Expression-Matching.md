@@ -5,20 +5,19 @@
 - [Default behaviour](#default-behaviour)
 - [Named capture-groups](#named-capture-groups)
 
-
 ### Default behaviour
 
 ```js
 match('hello, world!')(
-  when(/world/)(matches => {
+  when(/world/, fullRegExpMatchArray => {
     return matches
   })
 )
 // [ 'world', index: 7, input: 'hello, world!', groups: undefined ]
 
 match({ text: 'hello, world!' })(
-  when({ text: /world/ })(obj => {
-    return obj
+  when({ text: /world/ }, haystack => {
+    return haystack
   })
 )
 // { text: 'hello, world!' }
@@ -34,13 +33,14 @@ If specified, capture groups are extracted automatically from regular-expression
 
 ```js
 match('1 + 2')(
-  when(/(?<left>\d+) \+ (?<right>\d+)/)(
+  when(
+    /(?<left>\d+) \+ (?<right>\d+)/,
     ({ left, right }, fullRegExpMatchArray) => {
       return add(left, right)
     }
   ),
 
-  when(/no capture groups/)(fullRegExpMatchArray => {
+  when(/no capture groups/, fullRegExpMatchArray => {
     return 'so we get the full match array only'
   }),
 
