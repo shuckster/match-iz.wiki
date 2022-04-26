@@ -1,5 +1,9 @@
 # `match-iz` 🔥 docs
 
+```js
+import { match, when, otherwise } from 'match-iz'
+```
+
 Scroll down for:
 
 - [Pattern-helper Cheatsheets](#pattern-helper-cheatsheets)
@@ -30,6 +34,10 @@ Follow the links in the headers for example usage.
 | -                                                                                  | -                                                                                  | -                                                                                                 | -                                                                                | -                                                                                        | `isString`                                                                               | -                                                                                    | -                                                                                          |
 | -                                                                                  | -                                                                                  | -                                                                                                 | -                                                                                | -                                                                                        | `instanceOf`                                                                             | -                                                                                    | -                                                                                          |
 
+```js
+import { gt, lt, startsWith, ...etc } from 'match-iz'
+```
+
 ### Date Pattern-helpers
 
 | [Time](https://github.com/shuckster/match-iz/wiki/Date-Pattern-helpers#time) | [Days of the week](https://github.com/shuckster/match-iz/wiki/Date-Pattern-helpers#days-of-the-week) | [Weeks of the month](https://github.com/shuckster/match-iz/wiki/Date-Pattern-helpers#weeks-of-the-month) | [Months](https://github.com/shuckster/match-iz/wiki/Date-Pattern-helpers#months) | [Years](https://github.com/shuckster/match-iz/wiki/Date-Pattern-helpers#years) |
@@ -53,6 +61,11 @@ Follow the links in the headers for example usage.
 | -                                                                            | -                                                                                                    | -                                                                                                        | -                                                                                | -                                                                              |
 | `isTime(ms)`                                                                 | -                                                                                                    | -                                                                                                        | -                                                                                | -                                                                              |
 
+```js
+import { isHour, isDay, isTime, ...etc } from 'match-iz/dates'
+import { isHour, isDay, isTime, ...etc } from 'match-iz/dates/utc'
+```
+
 ## Installation / Imports
 
 ```
@@ -62,13 +75,13 @@ $ pnpm i match-iz
 ```js
 // ESM
 import { match, when, otherwise, ...core lib } from 'match-iz'
-import { isAM, isSat, ...date pattern-helpers } from 'match-iz/dates'
-import { isAM, isSat, ...UTC date pattern-helpers } from 'match-iz/dates/utc'
+import { isAM, isPM, ...date pattern-helpers } from 'match-iz/dates'
+import { isTime, ...UTC date pattern-helpers } from 'match-iz/dates/utc'
 
 // CJS
 const { match, when, otherwise, ...core lib } = require('match-iz')
-const { isAM, isSat, ...date pattern-helpers } = require('match-iz/dates')
-const { isAM, isSat, ...UTC date pattern-helpers } = require('match-iz/dates/utc')
+const { isAM, isPM, ...date pattern-helpers } = require('match-iz/dates')
+const { isTime, ...UTC date pattern-helpers } = require('match-iz/dates/utc')
 ```
 
 Browser/UMD:
