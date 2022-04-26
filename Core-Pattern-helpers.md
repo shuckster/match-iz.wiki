@@ -30,6 +30,8 @@ Just import them from `match-iz` as you do the core library:
 import { gt, lt, ...etc } from 'match-iz'
 ```
 
+---
+
 ### Numbers
 
 | Matchers                                | Meaning            |
@@ -47,6 +49,8 @@ match(5)(
 )
 ```
 
+---
+
 ### Strings
 
 | Matchers                  | Meaning            |
@@ -60,6 +64,8 @@ match('lorem ipsum')(
   when(endsWith('um'), 'Ends with "um"')
 )
 ```
+
+---
 
 ### Strings + Arrays
 
@@ -79,6 +85,8 @@ match([1, 2, 3, 4])(
 )
 ```
 
+---
+
 ### Arrays
 
 | Matchers         | Meaning                |
@@ -92,6 +100,8 @@ match(array)(
   when(every({ id: isNumber }), 'all items have an id property')
 )
 ```
+
+---
 
 ### Truthiness
 
@@ -110,6 +120,8 @@ match('')(
 )
 ```
 
+---
+
 ### Primitives
 
 | Matchers                                                                                             | Meaning               |
@@ -122,6 +134,8 @@ match([1, 2, 3])(
   when(instanceOf(Component), 'A nice component')
 )
 ```
+
+---
 
 ### Negation
 
@@ -138,6 +152,8 @@ match(5)(
   })
 )
 ```
+
+---
 
 ### Combinators
 
