@@ -2,10 +2,10 @@
 
 ## Core Library
 
-- match, against, when, otherwise
-- pluck() for extracting values from arrays/objects
-- spread() for defining identical object-key patterns
-- cata() for ADTs/monads
+- [match, against, when, otherwise](#match--against--when--otherwise)
+- [pluck() for extracting values from arrays/objects](#pluck)
+- [spread() for defining identical object-key patterns](#spread)
+- [cata() for ADTs/monads](#cata)
 
 ### match / against / when / otherwise
 
