@@ -5,7 +5,12 @@ Scroll down for:
 - [Pattern-helper Cheatsheets](#pattern-helper-cheatsheets)
 - [Installation / Imports](#installation--imports)
 
-Check the sidebar for everything else.
+Pages in this documentation:
+
+- [Core Library](https://github.com/shuckster/match-iz/wiki/Core-Library)
+- [Core Pattern-helpers](https://github.com/shuckster/match-iz/wiki/Core-Pattern-helpers)
+- [Date Pattern-helpers](https://github.com/shuckster/match-iz/wiki/Date-Pattern-helpers)
+- [Regular Expression Matching](https://github.com/shuckster/match-iz/wiki/Regular-Expression-Matching)
 
 ## Pattern-helper Cheatsheets
 
