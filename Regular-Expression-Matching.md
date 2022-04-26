@@ -10,7 +10,7 @@
 ```js
 match('hello, world!')(
   when(/world/, fullRegExpMatchArray => {
-    return matches
+    return fullRegExpMatchArray
   })
 )
 // [ 'world', index: 7, input: 'hello, world!', groups: undefined ]
