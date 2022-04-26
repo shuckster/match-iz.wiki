@@ -1,6 +1,6 @@
 # `match-iz` 🔥 docs
 
-## Some Examples:
+## Examples:
 
 In addition to the examples below, I've used `match-iz` myself in the following libraries: [sift-r](https://github.com/shuckster/sift-r) and [viddy](https://github.com/shuckster/viddy).
 
