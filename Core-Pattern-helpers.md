@@ -2,14 +2,14 @@
 
 ## Core Pattern-helpers
 
-- Numbers
-- Strings
-- Strings + Arrays
-- Arrays
-- Primitives
-- Truthiness
-- Negation
-- Combinators
+- [Numbers](#numbers)
+- [Strings](#strings)
+- [Strings + Arrays](#strings--arrays)
+- [Arrays](#arrays)
+- [Truthiness](#truthiness)
+- [Primitives](#primitives)
+- [Negation](#negation)
+- [Combinators](#combinators)
 
 `match-iz` provides a number of composable matchers you can use to build patterns:
 
