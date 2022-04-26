@@ -10,7 +10,7 @@
 
 The following date matchers are available from `match-iz/dates` (or directly from the `matchiz` global variable if you're using the browser-build.)
 
-| Time                       | Days of the week    | Weeks of the month | Months           | Years                 |
+| [Time](#time)                       | [Days of the week](#days-of-the-week)    | [Weeks of the month](#weeks-of-the-month) | [Months](#months)           | [Years](#years)                 |
 | -------------------------- | ------------------- | ------------------ | ---------------- | --------------------- |
 | `isHour(0..23)`            | `isDay(-31..31)`    | `nthSun(-5..5)`    | `isMonth(1..12)` | `isYear(n)`           |
 | `isMinute(0..59)`          | `isDayOfWeek(0..6)` | `nthMon(-5..5)`    | -                | `isWeekNumber(1..52)` |
