@@ -221,9 +221,9 @@ match(['', '2', undefined])(
 ```js
 lines.filter(
   against(
-    when(/remove-this-one/)(false),
-    when(/and-this-one-too/)(false),
-    when(endsWith('-and-another'))(false),
+    when(/remove-this-one/, false),
+    when(/and-this-one-too/, false),
+    when(endsWith('-and-another'), false),
     otherwise(true)
   )
 )
