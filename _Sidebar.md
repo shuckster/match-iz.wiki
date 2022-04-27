@@ -1,1 +1,0 @@
-[`match-iz` 🔥 ](https://github.com/shuckster/match-iz) | [npm](https://www.npmjs.com/package/match-iz) | [docs](https://github.com/shuckster/match-iz/wiki) | [top ⬆️](#)
