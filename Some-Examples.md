@@ -37,6 +37,8 @@ function AccountPage(props) {
 }
 ```
 
+What is [spread()](https://github.com/shuckster/match-iz/wiki/Core-Library#spread)?
+
 </details>
 
 &nbsp;
@@ -53,6 +55,8 @@ match(action)(
   otherwise(state)
 )
 ```
+
+What is [pluck()](https://github.com/shuckster/match-iz/wiki/Core-Library#pluck)?
 
 <details>
 <summary>Full example</summary>
@@ -85,6 +89,8 @@ const todosReducer = (state, action) =>
     otherwise(state)
   )
 ```
+
+What is [pluck()](https://github.com/shuckster/match-iz/wiki/Core-Library#pluck)?
 
 </details>
 
@@ -170,6 +176,8 @@ function getLength(vector) {
   )
 }
 ```
+
+What is [spread()](https://github.com/shuckster/match-iz/wiki/Core-Library#spread)?
 
 </details>
 
