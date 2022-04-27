@@ -4,7 +4,7 @@
 
 In addition to the examples below, I've used `match-iz` myself in the following libraries: [sift-r](https://github.com/shuckster/sift-r) and [viddy](https://github.com/shuckster/viddy).
 
-### Front-end component:
+### Front-end component
 
 ```jsx
 match(props)(
@@ -43,7 +43,7 @@ What is [spread()](https://github.com/shuckster/match-iz/wiki/Core-Library#sprea
 
 &nbsp;
 
-### Reducer:
+### Reducer
 
 ```js
 match(action)(
@@ -96,7 +96,7 @@ What is [pluck()](https://github.com/shuckster/match-iz/wiki/Core-Library#pluck)
 
 &nbsp;
 
-### Dates:
+### Dates
 
 ```js
 match(new Date())(
@@ -146,7 +146,7 @@ match(new Date())(
 
 &nbsp;
 
-### Overloading:
+### Overloading
 
 ```js
 match(vector)(
@@ -183,7 +183,7 @@ What is [spread()](https://github.com/shuckster/match-iz/wiki/Core-Library#sprea
 
 &nbsp;
 
-### Matching array shape:
+### Matching array shape
 
 ```js
 match(['', '2', undefined])(
@@ -216,7 +216,7 @@ match(['', '2', undefined])(
 
 &nbsp;
 
-### Data-last `against` can be useful for `map`/`filter`:
+### Data-last `against` can be useful for `map`/`filter`
 
 ```js
 lines.filter(
