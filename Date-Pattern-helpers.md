@@ -57,7 +57,7 @@ match(new Date())(
 
 | Matchers                                  | Meaning                                                                            |
 | ----------------------------------------- | ---------------------------------------------------------------------------------- |
-| `inThePast` / `inTheNext` / `inTheFuture` | in a past or future time-frame (`inTheNext` + `inTheFuture` as the same functions) |
+| `inThePast` / `inTheNext` / `inTheFuture` | in a past or future time-frame (`inTheNext` + `inTheFuture` are the same functions) |
 
 ```js
 match(new Date())(
