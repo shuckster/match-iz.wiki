@@ -47,7 +47,7 @@ import { isSun, ...etc } from 'match-iz/dates/utc'
 ```js
 match(new Date())(
   when(isTime(0), '1st of January 1970'),
-  when(isTime(inRange(+new Date(1990), +new Date(2020))), '30 year span')
+  when(isTime(inRange(+new Date(1990), +new Date(2020))), '30 year span'),
   when(
     isTime(ms => ms < 0),
     'Before the 1st of January 1970'
