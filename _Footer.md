@@ -1,1 +1,1 @@
-[`viddy` 🍊 ](https://github.com/shuckster/viddy) | [on npm](https://www.npmjs.com/package/viddy) | [docs home](https://github.com/shuckster/viddy/wiki) | [top of page](#)
+[`match-iz` 🔥 ](https://github.com/shuckster/match-iz) | [on npm](https://www.npmjs.com/package/match-iz) | [docs home](https://github.com/shuckster/match-iz/wiki) | [top of page](#)
