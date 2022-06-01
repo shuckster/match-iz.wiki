@@ -157,9 +157,9 @@ match(5)(
 
 ### Combinators
 
-| Matchers                                                           | Meaning     |
-| ------------------------------------------------------------------ | ----------- |
-| `allOf` / `anyOf` / `firstOf` / `lastOf` / `includedIn` / `hasOwn` | combinators |
+| Matchers                                                                          | Meaning     |
+| --------------------------------------------------------------------------------- | ----------- |
+| `allOf` / `anyOf` / `firstOf` / `lastOf` / `includedIn` / `hasOwn` / `isStrictly` | combinators |
 
 ```js
 match({ one: 1, two: 2, three: [1, 2, 'a'] })(
@@ -177,12 +177,17 @@ match({ one: 1, two: 2, three: [1, 2, 'a'] })(
   })
 )
 
-match([1, 'a', 3, 4, 5, 6])(
+const obj = { one: 1, two: 2 }
+
+match([1, 'a', 3, 4, 5, 6, obj])(
   when(lastOf(isNumber, isString), () => {
     return 'last two items are a number and a string'
   }),
   when(firstOf(isNumber, isString), () => {
     return 'first two items are a number and a string'
+  }),
+  when(lastOf(isStrictly(obj)), () => {
+    return 'last item is strictly equal to the object'
   })
 )
 ```
