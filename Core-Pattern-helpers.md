@@ -21,7 +21,7 @@
 | `lte(n)`            | -                   | -                                  | -                 | `truthy`                  | `isNumber`                                              | -                     | `lastOf(...)`               |
 | `inRange(x,y)`      | -                   | -                                  | -                 | -                         | [`isPojo`](https://google.com/search?q=javascript+pojo) | -                     | `includedIn(...)`           |
 | -                   | -                   | -                                  | -                 | -                         | `isRegExp`                                              | -                     | `hasOwn(...)`               |
-| -                   | -                   | -                                  | -                 | -                         | `isString`                                              | -                     | -                           |
+| -                   | -                   | -                                  | -                 | -                         | `isString`                                              | -                     | `isStrictly(x)`             |
 | -                   | -                   | -                                  | -                 | -                         | `instanceOf`                                            | -                     | -                           |
 
 Just import them from `match-iz` as you do the core library:
