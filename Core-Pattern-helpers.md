@@ -19,8 +19,8 @@
 | `lt(n)`             | `endsWith('s')`     | -                                  | `every(...)`      | `falsy`                   | `isDate`                                                | -                     | `anyOf(...)`                |
 | `gte(n)`            | -                   | -                                  | -                 | `defined`                 | `isFunction`                                            | -                     | `firstOf(...)`              |
 | `lte(n)`            | -                   | -                                  | -                 | `truthy`                  | `isNumber`                                              | -                     | `lastOf(...)`               |
-| `inRange(x,y)`      | -                   | -                                  | -                 | -                         | [`isPojo`](https://google.com/search?q=javascript+pojo) | -                     | `includedIn(...)`           |
-| -                   | -                   | -                                  | -                 | -                         | `isRegExp`                                              | -                     | `hasOwn(...)`               |
+| `inRange(x,y)`      | -                   | -                                  | -                 | `eq(obj)`                 | [`isPojo`](https://google.com/search?q=javascript+pojo) | -                     | `includedIn(...)`           |
+| -                   | -                   | -                                  | -                 | `deepEp(obj)`             | `isRegExp`                                              | -                     | `hasOwn(...)`               |
 | -                   | -                   | -                                  | -                 | -                         | `isString`                                              | -                     | `isStrictly(x)`             |
 | -                   | -                   | -                                  | -                 | -                         | `instanceOf`                                            | -                     | -                           |
 
@@ -118,6 +118,38 @@ match('')(
   when(falsy, "It's falsy"),
   when(truthy, "It's truthy")
 )
+```
+
+| Matchers        | Meaning                 |
+| --------------- | ----------------------- |
+| `eq` / `deepEq` | compare object-contents |
+
+```js
+match({ one: '1', two: '2', three: '3' })(
+  when({ one: '1', two: '2' }, 'partial match')
+)
+// 'partial match'
+
+match({ one: '1', two: '2', three: '3' })(
+  when(eq({ one: '1', two: '2' }), 'shallow match')
+)
+// undefined
+
+match({ one: '1', two: '2', three: { four: '4', five: '5' } })(
+  when(
+    eq({ one: '1', two: '2', three: eq({ four: '4' }) }),
+    'deep match using nested eq()'
+  )
+)
+// undefined
+
+match({ one: '1', two: '2', three: { four: '4', five: '5' } })(
+  when(
+    deepEq({ one: '1', two: '2', three: { four: '4' } }),
+    'deep match using deepEq()'
+  )
+)
+// undefined
 ```
 
 ---
