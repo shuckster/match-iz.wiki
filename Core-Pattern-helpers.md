@@ -122,7 +122,7 @@ match('')(
 
 | Matchers        | Meaning                 |
 | --------------- | ----------------------- |
-| `eq` / `deepEq` | compare object-contents |
+| `eq` / `deepEq` | "full" object-equality comparison |
 
 ```js
 match({ one: '1', two: '2', three: '3' })(
