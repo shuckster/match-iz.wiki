@@ -216,6 +216,146 @@ match(['', '2', undefined])(
 
 &nbsp;
 
+### Generators
+
+```js
+function* gen() {
+  yield 1
+  yield 2
+  yield 3
+}
+
+let res = match(gen())(
+  // use array-matchers with iterables
+  // to test emitted values
+  when([3, 2, 1], 'back'),
+  when([1, 2, 3], 'forward'),
+  otherwise('no match')
+)
+// "forward"
+```
+
+<details>
+<summary>Full example</summary>
+
+```js
+import * as matchiz from 'match-iz'
+
+const { match, when, otherwise, lastOf } = matchiz
+
+function* range(start, end) {
+  for (let i = start; i <= end; i++) {
+    yield i
+  }
+}
+
+let res = match(range(0, 100))(
+  when([1, 2, 3], () => {
+    return 'iterable emitted only 3 values: 1, 2, and 3'
+  }),
+  when(lastOf(50, 51), (captured) => {
+    console.log('everything iterated over to get here:', captured)
+    return captured
+  }),
+  otherwise('no match')
+)
+// [0, 1, 2, ..., 50, 51]
+```
+
+</details>
+
+&nbsp;
+
+### Map / Set
+
+```js
+
+let john = { name: 'John Doe' }
+let lily = { name: 'Lily Bush' }
+let peter = { name: 'Peter Drucker' }
+
+let userRolesMap = new Map([
+  [john, 'admin'],
+  [lily, 'editor'],
+  [peter, 'subscriber'],
+])
+
+match(userRolesMap)(
+  // Map: when({ key, value }, result/handler )
+  when(
+    {
+      key: { name: includes('Bush') },
+      value: isString,
+    },
+    ({ value: role }) => {
+      return role
+    }
+  ),
+  otherwise('sorry!')
+)
+// "editor"
+
+let userSet = new Set([john, lily, peter])
+
+match(userSet)(
+  // Set: when( value, result/handler )
+  when({ name: pluck(includes('Doe')) }, (value) => {
+    return value
+  }),
+  otherwise('sorry!')
+)
+// "John Doe"
+```
+
+<details>
+<summary>Full example</summary>
+
+```js
+import * as matchiz from 'match-iz'
+
+const { match, when, otherwise, includes, pluck } = matchiz
+
+let john = { name: 'John Doe' }
+let lily = { name: 'Lily Bush' }
+let peter = { name: 'Peter Drucker' }
+
+let userRolesMap = new Map([
+  [john, 'admin'],
+  [lily, 'editor'],
+  [peter, 'subscriber'],
+])
+
+match(userRolesMap)(
+  // Map: when({ key, value }, result/handler )
+  when(
+    {
+      key: { name: includes('Bush') },
+      value: isString,
+    },
+    ({ value: role }) => {
+      return role
+    }
+  ),
+  otherwise('sorry!')
+)
+// "editor"
+
+let userSet = new Set([john, lily, peter])
+
+match(userSet)(
+  // Set: when( value, result/handler )
+  when({ name: pluck(includes('Doe')) }, (value) => {
+    return value
+  }),
+  otherwise('sorry!')
+)
+// "John Doe"
+```
+
+</details>
+
+&nbsp;
+
 ### Data-last `against` can be useful for `map`/`filter`
 
 ```js
