@@ -30,6 +30,10 @@ The following date matchers are available from `match-iz/dates` (or directly fro
 | `inTheFuture(n,timeFrame)` | -                                     | -                                         | -                 | -                     |
 | -                          | -                                     | -                                         | -                 | -                     |
 | `isTime(ms)`               | -                                     | -                                         | -                 | -                     |
+| -                          | -                                     | -                                         | -                 | -                     |
+| `inDay/s(Date)`               | -                                     | -                                         | -                 | -                     |
+| `inMonth/s(Date)`               | -                                     | -                                         | -                 | -                     |
+| `inYear/s(Date)`               | -                                     | -                                         | -                 | -                     |
 
 ```js
 import { isSun, ...etc } from 'match-iz/dates'
@@ -52,6 +56,37 @@ match(new Date())(
     isTime(ms => ms < 0),
     'Before the 1st of January 1970'
   ),
+)
+```
+
+| Matchers                                  | Meaning                                                                            |
+| ----------------------------------------- | ---------------------------------------------------------------------------------- |
+| `inDay` / `inMonth` / `inYear` / `inDays` / `inMonths` / `inYears` | falls within the specified day(s), month(s), or year(s) |
+
+```js
+let date = new Date(2021, 0, 1, 12, 0, 0)
+match(date)(
+  when(inDay(new Date(2021, 0, 1)), 'January 1st 2021'),
+  when(inDay(new Date(2021, 0, 2)), 'January 2nd 2021')
+)
+```
+
+Use a 1-based month index by passing an array:
+
+```js
+let date = new Date(2021, 0, 1, 12, 0, 0)
+match(date)(
+  when(inDay([2021, 1, 1]), 'January 1st 2021'),
+  when(inDay([2021, 1, 2]), 'January 2nd 2021')
+)
+```
+
+The plural helpers accept arrays of date-objects and/or 1-based month-index arrays:
+
+```js
+let date = new Date(2021, 0, 1, 12, 0, 0)
+match(date)(
+  when(inDays([[2021, 1, 1], new Date(2021, 0, 2)]), 'January 1st or 2nd 2021')
 )
 ```
 
