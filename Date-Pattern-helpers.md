@@ -22,8 +22,8 @@ The following date matchers are available from `match-iz/dates` (or directly fro
 | `isAfternoon`              | `isThu`                               | -                                         | `isJun`           | -                     |
 | `isEvening`                | `isFri`                               | -                                         | `isJul`           | -                     |
 | -                          | `isSat`                               | -                                         | `isAug`           | -                     |
-| `isBefore`                 | -                                     | -                                         | `isSep`           | -                     |
-| `isAfter`                  | -                                     | -                                         | `isOct`           | -                     |
+| `isBefore(date)`                 | -                                     | -                                         | `isSep`           | -                     |
+| `isAfter(date)`                  | -                                     | -                                         | `isOct`           | -                     |
 | -                          | -                                     | -                                         | `isNov`           | -                     |
 | `inThePast(n,timeFrame)`   | -                                     | -                                         | `isDec`           | -                     |
 | `inTheNext(n,timeFrame)`   | -                                     | -                                         | -                 | -                     |
