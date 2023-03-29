@@ -65,6 +65,10 @@ import { isHour, isDay, isTime, ...etc } from 'match-iz/dates/utc'
 | `inTheFuture(n,timeFrame)`                                                   | -                                                                                                    | -                                                                                                        | -                                                                                | -                                                                              |
 | -                                                                            | -                                                                                                    | -                                                                                                        | -                                                                                | -                                                                              |
 | `isTime(ms)`                                                                 | -                                                                                                    | -                                                                                                        | -                                                                                | -                                                                              |
+| -                          | -                                     | -                                         | -                 | -                     |
+| `inDay/s(Date)`               | -                                     | -                                         | -                 | -                     |
+| `inMonth/s(Date)`               | -                                     | -                                         | -                 | -                     |
+| `inYear/s(Date)`               | -                                     | -                                         | -                 | -                     |
 
 ## Installation / Imports
 
