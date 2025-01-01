@@ -8,7 +8,7 @@ import { match, against, when, otherwise, pluck, rest, spread, cata } from 'matc
 
 - [match(), against(), when(), otherwise()](#match--against--when--otherwise)
 - [pluck() for extracting values from arrays/objects](#pluck)
-- [rest() for slurping remaining-values from arrays/objects](#rest)
+- [rest() for slurping remaining-values from arrays/objects](#rest) since `v5`
 - [spread() for defining identical object-key patterns](#spread)
 - [cata() for ADTs/monads](#cata)
 
