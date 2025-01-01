@@ -1,13 +1,14 @@
 # `match-iz` 🔥 docs
 
 ```js
-import { match, against, when, otherwise, pluck, spread, cata } from 'match-iz'
+import { match, against, when, otherwise, pluck, rest, spread, cata } from 'match-iz'
 ```
 
 ## Core Library
 
 - [match(), against(), when(), otherwise()](#match--against--when--otherwise)
 - [pluck() for extracting values from arrays/objects](#pluck)
+- [rest() for slurping remaining-values from arrays/objects](#rest)
 - [spread() for defining identical object-key patterns](#spread)
 - [cata() for ADTs/monads](#cata)
 
@@ -152,6 +153,54 @@ match({ message: 'hello wrrld!', number: 42 })(
 ```
 
 This behaviour was deprecated in version 2.3.0 and removed in version 3.0.0 to prevent unusual behaviour when working with haystacks that may or may not be an array.
+
+---
+
+### `rest()`
+
+For slurping and/or matching remaining-values from arrays/objects:
+
+```javascript
+// Objects
+match({ one: 1, two: 2, three: 3 })(
+  when({ one: 1, ...rest(isNumber) }, (_, rest) => {
+    console.log(rest);
+    // { two: 2, three: 3 }
+  }),
+)
+
+// Arrays
+match([1, 2, 3])(
+  when([1, rest(isNumber)], (_, rest) => {
+    console.log(rest);
+    // [2, 3]
+  }),
+)
+
+```
+
+Notice `rest()` is used for arrays, and `...rest()` for objects.
+
+You can omit the argument to `rest` to match/capture everything:
+
+```javascript 
+// Objects
+match({ one: 1, two: 2, three: 'three' })(
+  when({ one: 1, ...rest() }, (_, rest) => {
+    console.log(rest);
+    // { two: 2, three: 'three' }
+  }),
+)
+
+// Arrays
+match([1, 2, 'three'])(
+  when([1, rest()], (_, rest) => {
+    console.log(rest);
+    // [2, 'three']
+  }),
+)
+```
+Caveat: `rest` cannot yet be nested in sub-arrays or sub-objects.
 
 ---
 
